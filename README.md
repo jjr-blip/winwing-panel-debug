@@ -33,6 +33,22 @@ python -B .\rmp_panel_simulator.py
 
 ---
 
+## 界面预览
+
+### AGP（演示模式 `--demo`，未连接硬件）
+
+![AGP 面板模拟与调试界面](docs/images/agp_ui.png)
+
+顶部为起落架 / CHR / UTC 日期 / ET 四张状态卡与控制按钮；中间按实体面板布局绘制，绿色为实体或模拟生效状态、蓝色为电脑点击模拟；下方为输入事件日志。
+
+### RMP（连接实体面板）
+
+![RMP Console 界面](docs/images/rmp_ui.png)
+
+左侧为面板本体（ACTIVE / STBY 六位显示窗、TRANSFER 键与 SEL 灯、14 个按键及箭头灯、双环旋钮、ON/OFF 开关）；右侧为指示灯控制、显示亮度、数码管显示、21 Button 位图、安全查询与原始输入帧六张卡片。
+
+---
+
 ## 功能概览
 
 ### AGP（自动刹车和起降面板）
@@ -72,6 +88,7 @@ winwing-panel-debug/
 │   ├── 调试文档_RMP.md           # RMP 协议规格、实现说明与修复记录
 │   ├── 工作记录_我们做了什么.md  # 工作过程、验证证据、待办
 │   ├── 参考资料.md               # 厂商手册与协议来源（手册不随仓库分发）
+│   ├── images/                   # 界面截图（agp_ui.png / rmp_ui.png）
 │   └── reference/                # AGP 已实测输入/输出映射（JSON）
 ├── agp/                          # AGP 面板工具集
 │   ├── agp_panel_simulator.py    # 主程序：双向 GUI 模拟与调试
