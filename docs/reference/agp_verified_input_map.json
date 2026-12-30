@@ -1,0 +1,22 @@
+{
+  "device": {
+    "product": "WINWING AGP",
+    "vendorId": 16536,
+    "productId": 48000,
+    "usbDeviceVersionHex": "0105",
+    "inputReportLength": 64,
+    "inputReportId": 1
+  },
+  "bitNumbering": "buttonId N maps to bit N in little-endian report bytes 1..12; report byte 0 is the report ID",
+  "verifiedControls": [
+    { "name": "BRK_FAN_ON", "buttonId": 0, "byteOffset": 1, "maskHex": "01", "activeHigh": true },
+    { "name": "BRK_FAN_OFF", "buttonId": 1, "byteOffset": 1, "maskHex": "02", "activeHigh": true },
+    { "name": "AUTO_BRK_LO", "buttonId": 2, "byteOffset": 1, "maskHex": "04", "activeHigh": true },
+    { "name": "AUTO_BRK_MED", "buttonId": 3, "byteOffset": 1, "maskHex": "08", "activeHigh": true },
+    { "name": "AUTO_BRK_MAX", "buttonId": 4, "byteOffset": 1, "maskHex": "10", "activeHigh": true },
+    { "name": "ANTISKID_ON", "buttonId": 5, "byteOffset": 1, "maskHex": "20", "activeHigh": true },
+    { "name": "ANTISKID_OFF", "buttonId": 6, "byteOffset": 1, "maskHex": "40", "activeHigh": true },
+    { "name": "GEAR_UP", "buttonId": 23, "byteOffset": 3, "maskHex": "80", "activeHigh": true },
+    { "name": "GEAR_DOWN", "buttonId": 24, "byteOffset": 4, "maskHex": "01", "activeHigh": true }
+  ]
+}

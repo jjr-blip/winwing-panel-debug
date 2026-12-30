@@ -1,0 +1,20 @@
+{
+  "device": {
+    "product": "WINWING AGP",
+    "vendorId": 16536,
+    "productId": 48000,
+    "outputReportLength": 64
+  },
+  "verifiedLedControl": {
+    "name": "AUTO_BRK_LO_ON",
+    "reportId": 2,
+    "fixedPrefixHex": "02 80 BB 00 00 03 49",
+    "ledIdByteOffset": 7,
+    "ledId": 14,
+    "valueByteOffset": 8,
+    "onValue": 1,
+    "offValue": 0,
+    "remainingBytes": "zero padded to 64 bytes",
+    "evidence": "On and off WriteFile reports succeeded; user visually confirmed the LO ON lamp lit and then went dark; HID input remained readable afterward"
+  }
+}

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.jsonl
+*_hold_capture.txt
+_screen.png
+.vscode/
+.idea/
